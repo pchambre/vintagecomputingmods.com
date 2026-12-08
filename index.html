@@ -38,7 +38,13 @@
   header { padding: 56px 0 32px; }
   h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 40px); letter-spacing: -0.01em; }
   header p { margin: 0; color: var(--muted); max-width: 640px; }
-  .store-link { margin-top: 20px; display: inline-block; }
+  .header-links { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .button.secondary {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 8px 15px;
+  }
   .products {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -110,7 +116,10 @@
 <header class="wrap">
   <h1>Vintage Computing Mods</h1>
   <p>Accessories and tweaks for vintage computers, starting with the Sharp PC-1500, PC-1500A and TRS-80 PC-2 pocket computers.</p>
-  <a class="button store-link" href="https://lectronz.com/stores/vcmods">Visit the store on Lectronz</a>
+  <div class="header-links">
+    <a class="button" href="https://lectronz.com/stores/vcmods">Visit the store on Lectronz</a>
+    <a class="button secondary" href="https://www.facebook.com/groups/27851693974487196">Join the Facebook group</a>
+  </div>
 </header>
 
 <main class="wrap products">
@@ -223,6 +232,7 @@
 
 <footer class="wrap">
   <p>Ships from France through <a href="https://lectronz.com/stores/vcmods">Lectronz</a>.</p>
+  <p>News, questions and help: the <a href="https://www.facebook.com/groups/27851693974487196">Facebook group</a>.</p>
   <p>Firmware and hardware sources: <a href="https://github.com/pchambre/PC1500ExpansionModule">PC1500ExpansionModule on GitHub</a>.</p>
 </footer>
 </body>
