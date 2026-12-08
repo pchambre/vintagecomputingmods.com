@@ -84,6 +84,26 @@
     font-size: 15px;
   }
   footer p { margin: 4px 0; }
+  .section-title { margin: 8px 0 6px; font-size: 26px; }
+  .section-intro { margin: 0 0 20px; color: var(--muted); max-width: 640px; }
+  .software {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding-bottom: 48px;
+  }
+  .software .item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  .software h3 { margin: 0 0 6px; font-size: 18px; }
+  .software p { margin: 0 0 12px; color: var(--muted); }
+  .software .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .software .group { margin: 4px 0 -4px; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); grid-column: 1 / -1; }
 </style>
 </head>
 <body>
@@ -145,6 +165,54 @@
     </div>
   </article>
 </main>
+
+<section class="wrap" id="software">
+  <h2 class="section-title">Software</h2>
+  <p class="section-intro">Free, open-source software for the PC-1500 and the expansion modules.</p>
+  <div class="software">
+    <h3 class="group">Games</h3>
+    <div class="item">
+      <h3>ZIP/1500</h3>
+      <p>A Z-machine interpreter in LH5801 assembly. It plays Infocom's version-3 text adventures, such as Zork I, from the expansion module's SD card.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/PC1500ExpansionModule/tree/main/zmachine">Source and design notes</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Colossal Cave Adventure</h3>
+      <p>Crowther and Woods' original 350-point Adventure, written in C and compiled with SDCC for the LH5801. Its 41K of text lives in banked RAM: the Pocket Pi 1500 Internal Module, or a PC-1500A or PC-1501 with a CE-163F.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/sdcc-pc1500/tree/lh5801-pc1500/sdcc/device/examples/lh5801/banked/advent">Source and how to play</a>
+      </div>
+    </div>
+
+    <h3 class="group">Apps</h3>
+    <div class="item">
+      <h3>PC1500BLEHost</h3>
+      <p>The Bluetooth host app for the expansion modules, for Windows and Android. It's a file server for the PC-1500, a console for its output, a live mirror of its screen, and a CE-150 plotter and printer on your computer.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/PC1500ExpansionModule/tree/main/ble_app">Source</a>
+      </div>
+    </div>
+
+    <h3 class="group">Development tools</h3>
+    <div class="item">
+      <h3>SDCC and SDAS for the LH5801</h3>
+      <p>A fork of the Small Device C Compiler with a new backend for the PC-1500's LH5801 CPU, plus its assembler (sdaslh5801) and linker. Write PC-1500 programs in C, including banked programs larger than the machine's memory.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/sdcc-pc1500">sdcc-pc1500</a>
+        <a href="https://github.com/pchambre/sdcc-pc1500/blob/lh5801-pc1500/LH5801.md">Programming guide</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>LH5801 Assembly for VS Code</h3>
+      <p>A Visual Studio Code extension that highlights sdaslh5801 assembly for the PC-1500, matching the assembler's dialect.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/pc1500emu/tree/master/tools/vscode-lh5801-asm">Source</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <footer class="wrap">
   <p>Ships from France through <a href="https://lectronz.com/stores/vcmods">Lectronz</a>.</p>
