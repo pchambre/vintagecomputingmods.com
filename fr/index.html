@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vintage Computing Mods</title>
+<meta name="description" content="Modules d'extension et carte de remplacement de ROM pour les ordinateurs de poche Sharp PC-1500, PC-1500A et TRS-80 PC-2.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="https://vintagecomputingmods.com/">
+<link rel="alternate" hreflang="fr" href="https://vintagecomputingmods.com/fr/">
+<link rel="alternate" hreflang="x-default" href="https://vintagecomputingmods.com/">
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --card: #ffffff;
+    --text: #22211f;
+    --muted: #5f5b54;
+    --accent: #1f5fa8;
+    --accent-text: #ffffff;
+    --border: #e2ded5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161616;
+      --card: #202020;
+      --text: #ecebe8;
+      --muted: #aaa69e;
+      --accent: #5b9be0;
+      --accent-text: #0d1622;
+      --border: #333230;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+  header.wrap { padding-top: 24px; padding-bottom: 32px; }
+  h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 40px); letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); max-width: 640px; }
+  .lang { display: flex; justify-content: flex-end; gap: 8px; padding-top: 16px; font-size: 15px; color: var(--muted); }
+  .lang [aria-current] { color: var(--text); font-weight: 600; }
+  .header-links { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .button.secondary {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 8px 15px;
+  }
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding-bottom: 40px;
+  }
+  .product {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .product img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    display: block;
+    background: var(--border);
+  }
+  .product .body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .product h2 { margin: 0 0 6px; font-size: 20px; }
+  .product p { margin: 0 0 10px; color: var(--muted); }
+  .product ul { margin: 0 0 16px; padding-left: 20px; }
+  .product li { margin: 2px 0; }
+  .actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .button {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--accent-text);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 6px;
+  }
+  .button:hover { filter: brightness(1.08); }
+  a { color: var(--accent); }
+  footer.wrap {
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+    padding-bottom: 40px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  footer p { margin: 4px 0; }
+  .section-title { margin: 8px 0 6px; font-size: 26px; }
+  .section-intro { margin: 0 0 20px; color: var(--muted); max-width: 640px; }
+  .software {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding-bottom: 48px;
+  }
+  .software .item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  .software h3 { margin: 0 0 6px; font-size: 18px; }
+  .software p { margin: 0 0 12px; color: var(--muted); }
+  .software .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .software .group { margin: 4px 0 -4px; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<nav class="wrap lang" aria-label="Langue">
+  <a href="/" hreflang="en" lang="en">English</a>
+  <span aria-hidden="true">|</span>
+  <span aria-current="true">Français</span>
+</nav>
+<header class="wrap">
+  <h1>Vintage Computing Mods</h1>
+  <p>Accessoires et améliorations pour ordinateurs anciens, à commencer par les ordinateurs de poche Sharp PC-1500, PC-1500A et TRS-80 PC-2.</p>
+  <div class="header-links">
+    <a class="button" href="https://lectronz.com/stores/vcmods">Voir la boutique sur Lectronz</a>
+    <a class="button secondary" href="https://www.facebook.com/groups/27851693974487196">Rejoindre le groupe Facebook</a>
+  </div>
+</header>
+
+<main class="wrap products">
+  <article class="product" id="internal">
+    <img src="../images/internal-module.jpg" alt="La carte Pocket Pi 1500 Internal Module" width="896" height="640">
+    <div class="body">
+      <h2>Pocket Pi 1500 Internal Module</h2>
+      <p>Une carte d'extension qui se loge à l'intérieur du PC-1500, dans le connecteur du module mémoire.</p>
+      <ul>
+        <li>Toute la mémoire qu'un PC-1500 peut adresser, plus des banques de RAM commutables</li>
+        <li>Stockage sur carte microSD</li>
+        <li>Bluetooth LE&nbsp;: fichiers, impression et clavier</li>
+        <li>Images de ROM de remplacement</li>
+      </ul>
+      <div class="actions">
+        <a class="button" href="https://lectronz.com/products/pc-1500-internal-expansion-card">Acheter sur Lectronz</a>
+        <a href="https://github.com/pchambre/PC1500ExpansionModule/raw/main/Pi%201500%20Internal%20Module%20User%20Manual.pdf">Manuel d'utilisation (PDF, en anglais)</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="product" id="external">
+    <img src="../images/external-module.jpg" alt="Le module externe Pocket Pi 1500" width="853" height="640">
+    <div class="body">
+      <h2>Pocket Pi 1500 External Module</h2>
+      <p>Un module d'extension pour le port d'extension 60 broches du PC-1500, construit autour d'un Raspberry Pi Pico 2 W ou d'un Waveshare RP2350B-Plus-W.</p>
+      <ul>
+        <li>RAM d'extension</li>
+        <li>Stockage sur carte microSD</li>
+        <li>Bluetooth LE et Wi-Fi, y compris SSH</li>
+        <li>Le Pico peut être fourni monté et programmé</li>
+      </ul>
+      <div class="actions">
+        <a class="button" href="https://lectronz.com/products/pocket-pi-1500-external-module">Acheter sur Lectronz</a>
+        <a href="https://github.com/pchambre/PC1500ExpansionModule/raw/main/Pocket%20Pi%201500%20User%20Manual.pdf">Manuel d'utilisation (PDF, en anglais)</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="product" id="rom">
+    <img src="../images/rom-card.jpg" alt="La carte de remplacement de ROM du PC-1500" width="480" height="640">
+    <div class="body">
+      <h2>PC-1500 ROM Replacement Card</h2>
+      <p>Remplace la ROM intégrée du PC-1500, du PC-2 et des autres ordinateurs de poche à base de LH5801.</p>
+      <ul>
+        <li>Une EEPROM de 32 Ko contenant deux images de ROM</li>
+        <li>Choix de l'image par cavalier</li>
+      </ul>
+      <div class="actions">
+        <a class="button" href="https://lectronz.com/products/pc-1500-rom-replacement-card">Acheter sur Lectronz</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<section class="wrap" id="software">
+  <h2 class="section-title">Logiciels</h2>
+  <p class="section-intro">Des logiciels libres et gratuits pour le PC-1500 et les modules d'extension. Les pages liées sont en anglais.</p>
+  <div class="software">
+    <h3 class="group">Jeux</h3>
+    <div class="item">
+      <h3>ZIP/1500</h3>
+      <p>Un interpréteur Z-machine en assembleur LH5801. Il joue les aventures textuelles version 3 d'Infocom, comme Zork I, depuis la carte SD du module d'extension.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/PC1500ExpansionModule/tree/main/zmachine">Source et notes de conception</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Colossal Cave Adventure</h3>
+      <p>L'Adventure original de Crowther et Woods, en 350 points, écrit en C et compilé avec SDCC pour le LH5801. Ses 41 Ko de texte tiennent dans de la RAM par banques&nbsp;: le Pocket Pi 1500 Internal Module, ou un PC-1500A ou PC-1501 avec une CE-163F.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/sdcc-pc1500/tree/lh5801-pc1500/sdcc/device/examples/lh5801/banked/advent">Source et comment jouer</a>
+      </div>
+    </div>
+
+    <h3 class="group">Applications</h3>
+    <div class="item">
+      <h3>PC1500BLEHost</h3>
+      <p>L'application hôte Bluetooth des modules d'extension, pour Windows et Android. Elle sert au PC-1500 de serveur de fichiers, de console pour ses sorties, de miroir en direct de son écran, et de traceur et imprimante CE-150 sur votre ordinateur.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/PC1500ExpansionModule/tree/main/ble_app">Source</a>
+      </div>
+    </div>
+
+    <h3 class="group">Outils de développement</h3>
+    <div class="item">
+      <h3>SDCC et SDAS pour le LH5801</h3>
+      <p>Un fork du Small Device C Compiler avec un nouveau backend pour le processeur LH5801 du PC-1500, plus son assembleur (sdaslh5801) et son éditeur de liens. Écrivez vos programmes PC-1500 en C, y compris des programmes par banques plus grands que la mémoire de la machine.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/sdcc-pc1500">sdcc-pc1500</a>
+        <a href="https://github.com/pchambre/sdcc-pc1500/blob/lh5801-pc1500/LH5801.md">Guide de programmation</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>pc1500emu</h3>
+      <p>Un émulateur de PC-1500 pour Windows et Linux, écrit de zéro autour du LH5801. Il émule le PC-1500 et le PC-1500A, les modules RAM de type CE-155 et CE-163, et les modules d'extension eux-mêmes, avec la carte SD sous forme de dossier sur votre ordinateur et le Bluetooth de votre ordinateur. Chargez vos programmes directement depuis l'assembleur ou le compilateur, ou pilotez-le par des scripts.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/pc1500emu">Source et instructions de compilation</a>
+      </div>
+    </div>
+    <div class="item">
+      <h3>Assembleur LH5801 pour VS Code</h3>
+      <p>Une extension Visual Studio Code qui colore la syntaxe de l'assembleur sdaslh5801 du PC-1500, fidèle à son dialecte.</p>
+      <div class="links">
+        <a href="https://github.com/pchambre/pc1500emu/tree/master/tools/vscode-lh5801-asm">Source</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>Expédié depuis la France via <a href="https://lectronz.com/stores/vcmods">Lectronz</a>.</p>
+  <p>Actualités, questions et aide&nbsp;: le <a href="https://www.facebook.com/groups/27851693974487196">groupe Facebook</a>.</p>
+  <p>Sources du firmware et du matériel&nbsp;: <a href="https://github.com/pchambre/PC1500ExpansionModule">PC1500ExpansionModule sur GitHub</a>.</p>
+</footer>
+</body>
+</html>
