@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vintage Computing Mods</title>
+<meta name="description" content="Expansion modules and a ROM replacement card for the Sharp PC-1500, PC-1500A and TRS-80 PC-2 pocket computers.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #f6f4ef;
+    --card: #ffffff;
+    --text: #22211f;
+    --muted: #5f5b54;
+    --accent: #1f5fa8;
+    --accent-text: #ffffff;
+    --border: #e2ded5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161616;
+      --card: #202020;
+      --text: #ecebe8;
+      --muted: #aaa69e;
+      --accent: #5b9be0;
+      --accent-text: #0d1622;
+      --border: #333230;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 56px 0 32px; }
+  h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 40px); letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); max-width: 640px; }
+  .store-link { margin-top: 20px; display: inline-block; }
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding-bottom: 40px;
+  }
+  .product {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .product img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    display: block;
+    background: var(--border);
+  }
+  .product .body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .product h2 { margin: 0 0 6px; font-size: 20px; }
+  .product p { margin: 0 0 10px; color: var(--muted); }
+  .product ul { margin: 0 0 16px; padding-left: 20px; }
+  .product li { margin: 2px 0; }
+  .actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .button {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--accent-text);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 6px;
+  }
+  .button:hover { filter: brightness(1.08); }
+  a { color: var(--accent); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 24px 0 40px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Vintage Computing Mods</h1>
+  <p>Accessories and tweaks for vintage computers, starting with the Sharp PC-1500, PC-1500A and TRS-80 PC-2 pocket computers.</p>
+  <a class="button store-link" href="https://lectronz.com/stores/vcmods">Visit the store on Lectronz</a>
+</header>
+
+<main class="wrap products">
+  <article class="product" id="internal">
+    <img src="images/internal-module.jpg" alt="The Pi 1500 internal module card" width="896" height="640">
+    <div class="body">
+      <h2>Pi 1500 Internal Module</h2>
+      <p>An expansion card that fits inside the PC-1500, in the memory module socket.</p>
+      <ul>
+        <li>The most regular memory a PC-1500 can address, plus switchable RAM banks</li>
+        <li>microSD card storage, from new BASIC keywords</li>
+        <li>Bluetooth LE: files, printing and a keyboard</li>
+        <li>Replacement ROM images</li>
+      </ul>
+      <div class="actions">
+        <a class="button" href="https://lectronz.com/products/pc-1500-internal-expansion-card">Buy on Lectronz</a>
+        <a href="https://github.com/pchambre/PC1500ExpansionModule/raw/main/Pi%201500%20Internal%20Module%20User%20Manual.pdf">User manual (PDF)</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="product" id="external">
+    <img src="images/external-module.jpg" alt="The Pocket Pi 1500 external module" width="853" height="640">
+    <div class="body">
+      <h2>Pocket Pi 1500 External Module</h2>
+      <p>An expansion module for the PC-1500's 60-pin expansion port, built around a Raspberry Pi Pico 2 W or a Waveshare RP2350B-Plus-W.</p>
+      <ul>
+        <li>Expansion RAM</li>
+        <li>microSD card storage, from new BASIC keywords</li>
+        <li>Bluetooth LE and Wi-Fi, including SSH</li>
+        <li>The Pico can be pre-installed and programmed</li>
+      </ul>
+      <div class="actions">
+        <a class="button" href="https://lectronz.com/products/pocket-pi-1500-external-module">Buy on Lectronz</a>
+        <a href="https://github.com/pchambre/PC1500ExpansionModule/raw/main/Pocket%20Pi%201500%20User%20Manual.pdf">User manual (PDF)</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="product" id="rom">
+    <img src="images/rom-card.jpg" alt="The PC-1500 ROM replacement card" width="480" height="640">
+    <div class="body">
+      <h2>PC-1500 ROM Replacement Card</h2>
+      <p>Replaces the built-in ROM in the PC-1500, PC-2 and other LH5801-based pocket computers.</p>
+      <ul>
+        <li>A 32K EEPROM holding two ROM images</li>
+        <li>Pick the image with a jumper</li>
+      </ul>
+      <div class="actions">
+        <a class="button" href="https://lectronz.com/products/pc-1500-rom-replacement-card">Buy on Lectronz</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="wrap">
+  <p>Ships from France through <a href="https://lectronz.com/stores/vcmods">Lectronz</a>.</p>
+  <p>Firmware and hardware sources: <a href="https://github.com/pchambre/PC1500ExpansionModule">PC1500ExpansionModule on GitHub</a>.</p>
+</footer>
+</body>
+</html>
